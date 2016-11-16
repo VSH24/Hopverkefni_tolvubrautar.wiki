@@ -1,4 +1,4 @@
-##2.önn, hópverkefni tölvubrautar,  haust 2016.
+##Hópverkefni tölvubrautar
 
 <ol>
 	<li><b>Titill verkefnis</b>
