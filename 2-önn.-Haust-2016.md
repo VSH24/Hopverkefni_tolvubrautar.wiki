@@ -1,5 +1,4 @@
-##Hópverkefni VSH1TO haust 2016.
-###Hér koma tenglar á vefsíður hópanna. 
+##2.önn, hópverkefni tölvubrautar,  haust 2016.
 
 <ol>
 	<li><b>Titill verkefnis</b>
