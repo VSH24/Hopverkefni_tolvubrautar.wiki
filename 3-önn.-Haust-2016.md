@@ -3,8 +3,8 @@
 <ol>
 	<li><b>Titill verkefnis</b>
 	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
+		<li>https://github.com/Cindexin/HopverkefniOnn3</li>
+		<li>Elvar Snær Gunnarsson</li>
 		<li>Nafn</li>
 		<li>Vefsíða:</li>
 	  </ul>
