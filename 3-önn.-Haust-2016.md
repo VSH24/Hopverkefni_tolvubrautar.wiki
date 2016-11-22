@@ -27,17 +27,17 @@
         </li>
 	<li><b>Titill verkefnis</b>
 	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
+		<li>https://github.com/Dangkey/Hopverkefni3onn</li>
+		<li>Elas Juknevicius </li>
 		<li>Nafn</li>
 		<li>Vefsíða:</li>
 	  </ul>
         </li>
-	<li><b>Titill verkefnis</b>
+	<li><b>BlackJack</b>
 	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
-		<li>Nafn</li>
+		<li>https://github.com/erlaoskars/Lokaverkefni_BlackJack</li>
+		<li>Erla Óskarsdóttir og </li>
+		<li>Hrafnkell Þorri Þrastarson</li>
 		<li>Vefsíða:</li>
 	  </ul>
         </li>
