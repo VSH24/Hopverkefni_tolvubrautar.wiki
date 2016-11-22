@@ -11,9 +11,9 @@
         </li>
 	<li><b>Titill verkefnis</b>
 	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
-		<li>Nafn</li>
+		<li>https://github.com/robertatli/Hopverkefni3onn</li>
+		<li>Róbert Atli</li>
+		<li>FunkyMicrowave</li>
 		<li>Vefsíða:</li>
 	  </ul>
         </li>
