@@ -19,9 +19,9 @@
         </li>
 	<li><b>Titill verkefnis</b>
 	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
-		<li>Nafn</li>
+		<li>https://github.com/Arnlaugur/Hopverkefni</li>
+		<li>Arnlaugur Samúel Arnþórsson </li>
+		<li>Bjarki Þór Valdimarsson</li>
 		<li>Vefsíða:</li>
 	  </ul>
         </li>
