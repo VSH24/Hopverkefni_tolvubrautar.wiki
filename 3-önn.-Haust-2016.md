@@ -5,7 +5,7 @@
 	  <ul>
 		<li>https://github.com/Cindexin/HopverkefniOnn3</li>
 		<li>Elvar Snær Gunnarsson</li>
-		<li>Nafn</li>
+		<li>Arnar Daði Steinþórsson</li>
 		<li>Vefsíða:</li>
 	  </ul>
         </li>
